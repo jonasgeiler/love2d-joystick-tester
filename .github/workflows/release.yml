@@ -79,7 +79,7 @@ jobs:
           path: ./release/
 
       - name: Create Windows packages
-        uses: love-actions/love-actions-windows@9415d83f5753620a85bb3351a61e5dbbf1bc5726 # v1.1.6
+        uses: love-actions/love-actions-windows@59e3ee21cf7d89c49e10b7a8d6a6b1f92736358c # v2.1.1
         with:
           love-package: ./release/joysticktester.love
           icon-path: ./assets/icon.ico
