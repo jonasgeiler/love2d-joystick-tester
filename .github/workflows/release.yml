@@ -34,7 +34,7 @@ jobs:
         run: 7z a -tzip ../release/joysticktester.love ./
 
       - name: Create Linux packages
-        uses: love-actions/love-actions-linux@a88721b73fe4358039f95e523ed6c82124c4c43b # v1.2.3
+        uses: love-actions/love-actions-linux@b57cbbbf9dda8c8d6b3449f9a698509c030ecc82 # v2.1.0
         with:
           app-name: Joystick Tester
           bundle-id: com.jonasgeiler.joysticktester
